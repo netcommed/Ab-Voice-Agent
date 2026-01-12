@@ -1,0 +1,7 @@
+{
+  "name": "AB Logistics AI Voice Agent",
+  "description": "A professional AI-powered voice assistant for AB Logistics Nigeria, handling shipments, tracking, and customer inquiries with real-time audio interaction.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
